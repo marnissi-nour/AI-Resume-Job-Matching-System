@@ -107,8 +107,8 @@ resume-matcher/
 
 ```bash
 # Clone and enter the project
-git clone https://github.com/your-username/resume-matcher.git
-cd resume-matcher
+git clone https://github.com/marnissi-nour/AI-Resume-Job-Matching-System.git
+cd AI-Resume-Job-Matching-System
 
 # Set up a virtual environment
 python -m venv venv
